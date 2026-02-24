@@ -1,0 +1,37 @@
+# Base packages
+jupyterlab>=4.1,<5
+notebook>=7
+jupyter_server>=2
+jupyterlab-git>=0.50
+jupytext>=1.16
+ipywidgets
+kaggle
+pandas
+scikit-learn
+matplotlib
+seaborn
+transformers
+accelerate
+
+# Editor improvements
+jupyterlab-lsp>=5
+python-lsp-server[all]
+jupyterlab-code-formatter>=2.2
+black
+isort
+jupyterlab-execute-time
+
+# Project packages
+pydicom
+pillow
+bitsandbytes
+
+# Dataset generation
+lpips
+monai
+monai-generative
+SimpleITK
+nibabel
+scipy
+scikit-image
+tqdm
